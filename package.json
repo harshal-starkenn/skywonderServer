@@ -1,0 +1,17 @@
+{
+  "name": "chinaskywoner",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test-tcp.js"
+  },
+  "keywords": ["jt808", "jt1078", "gps", "tracker"],
+  "author": "",
+  "license": "ISC",
+  "description": "JT/T 808/1078 vehicle terminal server - TCP, MQTT, FTP",
+  "dependencies": {
+    "aedes": "^1.0.2",
+    "ftp-srv": "^4.6.3"
+  }
+}

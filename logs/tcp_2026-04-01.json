@@ -1,0 +1,194 @@
+[
+  {
+    "timestamp": "2026-04-01T07:04:10.350Z",
+    "source": "tcp",
+    "event": "RAW_DATA",
+    "remoteAddr": "127.0.0.1:50482",
+    "terminalPhone": null,
+    "hex": "7e0102000d077076779167000338333037373037363737393136b97e",
+    "length": 28
+  },
+  {
+    "timestamp": "2026-04-01T07:04:10.351Z",
+    "source": "tcp",
+    "event": "MESSAGE",
+    "remoteAddr": "127.0.0.1:50482",
+    "messageId": "0x0102",
+    "messageIdNum": 258,
+    "messageName": "TERMINAL_AUTH",
+    "terminalPhone": "77076779167",
+    "sequenceNumber": 3,
+    "bodyLength": 13,
+    "checksumValid": true,
+    "hasSubPackage": 0,
+    "raw": "0102000d077076779167000338333037373037363737393136b9",
+    "data": {
+      "authCode": "8307707677916"
+    }
+  },
+  {
+    "timestamp": "2026-04-01T07:04:10.352Z",
+    "source": "tcp",
+    "event": "RESPONSE_SENT",
+    "remoteAddr": "127.0.0.1:50482",
+    "terminalPhone": "77076779167",
+    "responseHex": "7e8001000507707677916700000003010200047e"
+  },
+  {
+    "timestamp": "2026-04-01T07:04:10.852Z",
+    "source": "tcp",
+    "event": "RAW_DATA",
+    "remoteAddr": "127.0.0.1:50482",
+    "terminalPhone": "77076779167",
+    "hex": "7e02000028077076779167000900000000000c0003011b1bbc046632b301f400000000230101100124250400000000300116310106217e",
+    "length": 55
+  },
+  {
+    "timestamp": "2026-04-01T07:04:10.854Z",
+    "source": "tcp",
+    "event": "MESSAGE",
+    "remoteAddr": "127.0.0.1:50482",
+    "messageId": "0x0200",
+    "messageIdNum": 512,
+    "messageName": "LOCATION_REPORT",
+    "terminalPhone": "77076779167",
+    "sequenceNumber": 9,
+    "bodyLength": 40,
+    "checksumValid": true,
+    "hasSubPackage": 0,
+    "raw": "02000028077076779167000900000000000c0003011b1bbc046632b301f40000000023010110012425040000000030011631010621",
+    "data": {
+      "alarmFlags": "0x00000000",
+      "activeAlarms": [],
+      "statusFlags": "0x000c0003",
+      "activeStatus": [
+        "ACC_ON",
+        "POSITIONED",
+        "GPS_POSITIONING",
+        "BEIDOU_POSITIONING"
+      ],
+      "latitude": 18.553788,
+      "longitude": 73.806515,
+      "altitude": 500,
+      "speed": 0,
+      "direction": 0,
+      "timestamp": "2023-1-1 10:1:24",
+      "extras": {
+        "extStatusFlags": "0x0",
+        "signalStrength": 22,
+        "gnssSatelliteCount": 6
+      }
+    }
+  },
+  {
+    "timestamp": "2026-04-01T07:04:10.855Z",
+    "source": "tcp",
+    "event": "RESPONSE_SENT",
+    "remoteAddr": "127.0.0.1:50482",
+    "terminalPhone": "77076779167",
+    "responseHex": "7e80010005077076779167000100090200000e7e"
+  },
+  {
+    "timestamp": "2026-04-01T07:04:11.353Z",
+    "source": "tcp",
+    "event": "RAW_DATA",
+    "remoteAddr": "127.0.0.1:50482",
+    "terminalPhone": "77076779167",
+    "hex": "7e000200000770767791670006847e",
+    "length": 15
+  },
+  {
+    "timestamp": "2026-04-01T07:04:11.354Z",
+    "source": "tcp",
+    "event": "MESSAGE",
+    "remoteAddr": "127.0.0.1:50482",
+    "messageId": "0x0002",
+    "messageIdNum": 2,
+    "messageName": "TERMINAL_HEARTBEAT",
+    "terminalPhone": "77076779167",
+    "sequenceNumber": 6,
+    "bodyLength": 0,
+    "checksumValid": true,
+    "hasSubPackage": 0,
+    "raw": "00020000077076779167000684",
+    "data": {
+      "type": "heartbeat"
+    }
+  },
+  {
+    "timestamp": "2026-04-01T07:04:11.354Z",
+    "source": "tcp",
+    "event": "RESPONSE_SENT",
+    "remoteAddr": "127.0.0.1:50482",
+    "terminalPhone": "77076779167",
+    "responseHex": "7e8001000507707677916700020006000200027e"
+  },
+  {
+    "timestamp": "2026-04-01T07:04:11.854Z",
+    "source": "tcp",
+    "event": "RAW_DATA",
+    "remoteAddr": "127.0.0.1:50482",
+    "terminalPhone": "77076779167",
+    "hex": "7e0704002d0770767791670007000101002800000000000c000d0000000000000000000000000000230101100025250400000000300100310100b67e",
+    "length": 60
+  },
+  {
+    "timestamp": "2026-04-01T07:04:11.855Z",
+    "source": "tcp",
+    "event": "MESSAGE",
+    "remoteAddr": "127.0.0.1:50482",
+    "messageId": "0x0704",
+    "messageIdNum": 1796,
+    "messageName": "BULK_LOCATION_UPLOAD",
+    "terminalPhone": "77076779167",
+    "sequenceNumber": 7,
+    "bodyLength": 45,
+    "checksumValid": true,
+    "hasSubPackage": 0,
+    "raw": "0704002d0770767791670007000101002800000000000c000d0000000000000000000000000000230101100025250400000000300100310100b6",
+    "data": {
+      "count": 1,
+      "type": "BLIND_AREA_SUPPLEMENT",
+      "locations": [
+        {
+          "alarmFlags": "0x00000000",
+          "activeAlarms": [],
+          "statusFlags": "0x000c000d",
+          "activeStatus": [
+            "ACC_ON",
+            "SOUTH_LATITUDE",
+            "WEST_LONGITUDE",
+            "GPS_POSITIONING",
+            "BEIDOU_POSITIONING"
+          ],
+          "latitude": 0,
+          "longitude": 0,
+          "altitude": 0,
+          "speed": 0,
+          "direction": 0,
+          "timestamp": "2023-1-1 10:0:25",
+          "extras": {
+            "extStatusFlags": "0x0",
+            "signalStrength": 0,
+            "gnssSatelliteCount": 0
+          }
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-04-01T07:04:11.855Z",
+    "source": "tcp",
+    "event": "RESPONSE_SENT",
+    "remoteAddr": "127.0.0.1:50482",
+    "terminalPhone": "77076779167",
+    "responseHex": "7e8001000507707677916700030007070400037e"
+  },
+  {
+    "timestamp": "2026-04-01T07:04:14.358Z",
+    "source": "tcp",
+    "event": "DISCONNECT",
+    "remoteAddr": "127.0.0.1:50482",
+    "terminalPhone": "77076779167"
+  }
+]
